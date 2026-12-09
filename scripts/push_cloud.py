@@ -9,7 +9,7 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 SCHED = os.path.join(HERE, '..', 'data', 'schedule.json')
 
 def send(content, msgtype='markdown'):
-    body = json.dumps({msgtype: {'content': content}}).encode('utf-8')
+    body = json.dumps({'msgtype': msgtype, msgtype: {'content': content}}).encode('utf-8')
     req = urllib.request.Request(WEBHOOK, data=body, headers={'Content-Type': 'application/json'})
     with urllib.request.urlopen(req, timeout=30) as r:
         print('webhook:', r.status, r.read().decode(), flush=True)

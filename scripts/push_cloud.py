@@ -43,9 +43,13 @@ if n == 1:
     img = os.path.join(HERE, '..', 'kickoff.png')
     if os.path.exists(img):
         send_image(img)
+_base = hit['link'].split('?')[0]
+if n <= 10:
+    _base = _base.replace('day' + hit['day'] + '.html', 'day' + hit['day'] + '_qr.html')
+link = _base + '?v=' + str(int(datetime.now(timezone(timedelta(hours=8))).timestamp()))
 content = (f"🌙 晚间共读 · 《第二座山》\n"
            f"👀{hit.get('intro', '')}\n"
-           f"🎧 [点击收听“{hit.get('badge', hit['chapter'])}”第{n}天共读]({hit['link']})\n"
+           f"🎧 [点击收听“{hit.get('badge', hit['chapter'])}”第{n}天共读]({link})\n"
            f"📜听完后在本群分享你的“心得漫步”吧~（次日19:00前）\n"
            f"💪每日一学 成长在日常")
 send(content)

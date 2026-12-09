@@ -1,7 +1,7 @@
 name: daily-push
 on:
   schedule:
-    - cron: '0 11 * * *'
+    - cron: '30 10 * * *'
   workflow_dispatch:
     inputs:
       probe:

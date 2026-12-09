@@ -1,0 +1,20 @@
+name: daily-poster-push
+# 每天北京时间 19:00（UTC 11:00）向企微群机器人推送当日共读海报链接
+on:
+  schedule:
+    - cron: '0 11 * * *'
+  workflow_dispatch: {}   # 支持手动点 Run workflow 测试
+
+permissions:
+  contents: read
+
+jobs:
+  push:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Send daily poster to WeCom
+        env:
+          WECOM_WEBHOOK: ${{ secrets.WECOM_WEBHOOK }}
+        run: bash scripts/daily_push.sh

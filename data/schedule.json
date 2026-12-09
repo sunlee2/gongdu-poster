@@ -1,5 +1,5 @@
 {
- "site": "https://sunlee2.github.io/gongdu-poster",
+ "site": "https://x.geely.com/sites/s/x5Jdpgj-oSjdlsw6HMR08A",
  "forms": {
   "ganxiang": "https://geely.feishu.cn/base/EjKrbgKcaavsC5sFoWqc6jlFnUg?table=tbl2eUV1OIos7kGx&view=vewsPAlBRy",
   "jinju": "https://geely.feishu.cn/base/EjKrbgKcaavsC5sFoWqc6jlFnUg?table=tblxqdBggOuZqk1l&view=vewFG0yCi8"
@@ -9,157 +9,208 @@
   {
    "date": "2026-12-09",
    "day": "01",
-   "chapter": "引言1、引言2"
+   "chapter": "引言1、引言2",
+   "badge": "引言1·引言2",
+   "intro": "你是否也见过那种眼里有光的人？他们不争不抢，却自带光芒。",
+   "link": "https://x.geely.com/sites/s/x5Jdpgj-oSjdlsw6HMR08A/day01.html"
   },
   {
    "date": "2026-12-10",
    "day": "02",
-   "chapter": "引言3"
+   "chapter": "引言3",
+   "badge": "引言3",
+   "intro": "喜悦不同于快乐：快乐取决于境遇，喜悦源于与他人的联结。",
+   "link": "https://x.geely.com/sites/s/x5Jdpgj-oSjdlsw6HMR08A/day02.html"
   },
   {
    "date": "2026-12-11",
    "day": "03",
-   "chapter": "第一章 道德生态学"
+   "chapter": "第一章 道德生态学",
+   "badge": "第一章·道德生态学",
+   "intro": "我们不是孤立的个体，而是彼此嵌套的生态。",
+   "link": "https://x.geely.com/sites/s/x5Jdpgj-oSjdlsw6HMR08A/day03.html"
   },
   {
    "date": "2026-12-12",
    "day": "04",
-   "chapter": "第二章 照片墙上的生活 · 第三章 没有安全感的超常成功者"
+   "chapter": "第二章 照片墙上的生活 · 第三章 没有安全感的超常成功者",
+   "badge": "第二、三章·照片墙与超常成功者",
+   "intro": "照片墙上的生活是给别人看的；把自我价值押在下一座山顶上的人，永远缺一份安全感。",
+   "link": "https://x.geely.com/sites/s/x5Jdpgj-oSjdlsw6HMR08A/day04.html"
   },
   {
    "date": "2026-12-13",
    "day": "05",
-   "chapter": "第四章 山谷"
+   "chapter": "第四章 山谷",
+   "badge": "第四章·山谷",
+   "intro": "山谷不是失败，而是拆掉旧我的地方。",
+   "link": "https://x.geely.com/sites/s/x5Jdpgj-oSjdlsw6HMR08A/day05.html"
   },
   {
    "date": "2026-12-14",
    "day": "06",
-   "chapter": "第五章 旷野 · 第六章 心灵与灵魂"
+   "chapter": "第五章 旷野 · 第六章 心灵与灵魂",
+   "badge": "第五、六章·旷野与灵魂",
+   "intro": "旷野里没有路标，灵魂却在安静中开口：心灵想要成就，灵魂想要归属。",
+   "link": "https://x.geely.com/sites/s/x5Jdpgj-oSjdlsw6HMR08A/day06.html"
   },
   {
    "date": "2026-12-15",
    "day": "07",
-   "chapter": "第七章 承诺的生活"
+   "chapter": "第七章 承诺的生活",
+   "badge": "第七章·承诺的生活",
+   "intro": "承诺不是束缚，而是把自己交给比自我更大的事物。",
+   "link": "https://x.geely.com/sites/s/x5Jdpgj-oSjdlsw6HMR08A/day07.html"
   },
   {
    "date": "2026-12-16",
    "day": "08",
-   "chapter": "第八章 第二座山 1"
+   "chapter": "第八章 第二座山 1",
+   "badge": "第八章·第二座山1",
+   "intro": "第一座山关乎自立，第二座山关乎互赖。",
+   "link": "https://x.geely.com/sites/s/x5Jdpgj-oSjdlsw6HMR08A/day08.html"
   },
   {
    "date": "2026-12-17",
    "day": "09",
-   "chapter": "第八章 第二座山 2"
+   "chapter": "第八章 第二座山 2",
+   "badge": "第八章·第二座山2",
+   "intro": "第二座山的风景不在顶峰，而在与你同行的人脸上。",
+   "link": "https://x.geely.com/sites/s/x5Jdpgj-oSjdlsw6HMR08A/day09.html"
   },
   {
    "date": "2026-12-18",
    "day": "10",
-   "chapter": "第九章 职业的样貌 · 第十章 传报时刻"
+   "chapter": "第九章 职业的样貌 · 第十章 传报时刻",
+   "badge": "第九、十章·职业与传报时刻",
+   "intro": "职业不是谋生的岗位，而是被召唤的方向。",
+   "link": "https://x.geely.com/sites/s/x5Jdpgj-oSjdlsw6HMR08A/day10.html"
   },
   {
    "date": "2026-12-19",
    "day": "11",
-   "chapter": "第十一章 导师的职责 · 第十二章 吸血鬼问题 1"
+   "chapter": "第十一章 导师的职责 · 第十二章 吸血鬼问题 1",
+   "link": "https://x.geely.com/sites/s/x5Jdpgj-oSjdlsw6HMR08A/day11.html"
   },
   {
    "date": "2026-12-20",
    "day": "12",
-   "chapter": "第十二章 吸血鬼问题 2"
+   "chapter": "第十二章 吸血鬼问题 2",
+   "link": "https://x.geely.com/sites/s/x5Jdpgj-oSjdlsw6HMR08A/day12.html"
   },
   {
    "date": "2026-12-21",
    "day": "13",
-   "chapter": "第十三章 精通"
+   "chapter": "第十三章 精通",
+   "link": "https://x.geely.com/sites/s/x5Jdpgj-oSjdlsw6HMR08A/day13.html"
   },
   {
    "date": "2026-12-22",
    "day": "14",
-   "chapter": "第十四章 无上的婚姻"
+   "chapter": "第十四章 无上的婚姻",
+   "link": "https://x.geely.com/sites/s/x5Jdpgj-oSjdlsw6HMR08A/day14.html"
   },
   {
    "date": "2026-12-23",
    "day": "15",
-   "chapter": "第十五章 亲密关系：阶段一"
+   "chapter": "第十五章 亲密关系：阶段一",
+   "link": "https://x.geely.com/sites/s/x5Jdpgj-oSjdlsw6HMR08A/day15.html"
   },
   {
    "date": "2026-12-24",
    "day": "16",
-   "chapter": "第十六章 亲密关系：阶段二"
+   "chapter": "第十六章 亲密关系：阶段二",
+   "link": "https://x.geely.com/sites/s/x5Jdpgj-oSjdlsw6HMR08A/day16.html"
   },
   {
    "date": "2026-12-25",
    "day": "17",
-   "chapter": "第十七章 婚姻选择"
+   "chapter": "第十七章 婚姻选择",
+   "link": "https://x.geely.com/sites/s/x5Jdpgj-oSjdlsw6HMR08A/day17.html"
   },
   {
    "date": "2026-12-26",
    "day": "18",
-   "chapter": "第十八章 婚姻：共建的学校"
+   "chapter": "第十八章 婚姻：共建的学校",
+   "link": "https://x.geely.com/sites/s/x5Jdpgj-oSjdlsw6HMR08A/day18.html"
   },
   {
    "date": "2026-12-27",
    "day": "19",
-   "chapter": "第十九章 智力的承诺"
+   "chapter": "第十九章 智力的承诺",
+   "link": "https://x.geely.com/sites/s/x5Jdpgj-oSjdlsw6HMR08A/day19.html"
   },
   {
    "date": "2026-12-28",
    "day": "20",
-   "chapter": "第二十章 宗教的承诺"
+   "chapter": "第二十章 宗教的承诺",
+   "link": "https://x.geely.com/sites/s/x5Jdpgj-oSjdlsw6HMR08A/day20.html"
   },
   {
    "date": "2026-12-29",
    "day": "21",
-   "chapter": "第二十一章 意外的转折 1"
+   "chapter": "第二十一章 意外的转折 1",
+   "link": "https://x.geely.com/sites/s/x5Jdpgj-oSjdlsw6HMR08A/day21.html"
   },
   {
    "date": "2026-12-30",
    "day": "22",
-   "chapter": "第二十一章 意外的转折 2"
+   "chapter": "第二十一章 意外的转折 2",
+   "link": "https://x.geely.com/sites/s/x5Jdpgj-oSjdlsw6HMR08A/day22.html"
   },
   {
    "date": "2026-12-31",
    "day": "23",
-   "chapter": "第二十一章 意外的转折 3、4"
+   "chapter": "第二十一章 意外的转折 3、4",
+   "link": "https://x.geely.com/sites/s/x5Jdpgj-oSjdlsw6HMR08A/day23.html"
   },
   {
    "date": "2027-01-01",
    "day": "24",
-   "chapter": "第二十一章 意外的转折 5"
+   "chapter": "第二十一章 意外的转折 5",
+   "link": "https://x.geely.com/sites/s/x5Jdpgj-oSjdlsw6HMR08A/day24.html"
   },
   {
    "date": "2027-01-03",
    "day": "25",
-   "chapter": "第二十二章 阶梯和墙壁"
+   "chapter": "第二十二章 阶梯和墙壁",
+   "link": "https://x.geely.com/sites/s/x5Jdpgj-oSjdlsw6HMR08A/day25.html"
   },
   {
    "date": "2027-01-04",
    "day": "26",
-   "chapter": "第二十三章 社区建设 阶段一 1"
+   "chapter": "第二十三章 社区建设 阶段一 1",
+   "link": "https://x.geely.com/sites/s/x5Jdpgj-oSjdlsw6HMR08A/day26.html"
   },
   {
    "date": "2027-01-05",
    "day": "27",
-   "chapter": "第二十三章 社区建设 阶段一 2"
+   "chapter": "第二十三章 社区建设 阶段一 2",
+   "link": "https://x.geely.com/sites/s/x5Jdpgj-oSjdlsw6HMR08A/day27.html"
   },
   {
    "date": "2027-01-06",
    "day": "28",
-   "chapter": "第二十四章 社区建设 阶段二 1"
+   "chapter": "第二十四章 社区建设 阶段二 1",
+   "link": "https://x.geely.com/sites/s/x5Jdpgj-oSjdlsw6HMR08A/day28.html"
   },
   {
    "date": "2027-01-07",
    "day": "29",
-   "chapter": "第二十四章 社区建设 阶段二 2"
+   "chapter": "第二十四章 社区建设 阶段二 2",
+   "link": "https://x.geely.com/sites/s/x5Jdpgj-oSjdlsw6HMR08A/day29.html"
   },
   {
    "date": "2027-01-08",
    "day": "30",
-   "chapter": "第二十五章 结论：关系主义宣言 1"
+   "chapter": "第二十五章 结论：关系主义宣言 1",
+   "link": "https://x.geely.com/sites/s/x5Jdpgj-oSjdlsw6HMR08A/day30.html"
   },
   {
    "date": "2027-01-09",
    "day": "31",
-   "chapter": "第二十五章 结论：关系主义宣言 2（全书完）"
+   "chapter": "第二十五章 结论：关系主义宣言 2（全书完）",
+   "link": "https://x.geely.com/sites/s/x5Jdpgj-oSjdlsw6HMR08A/day31.html"
   }
  ]
 }

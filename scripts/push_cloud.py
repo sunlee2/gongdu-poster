@@ -8,11 +8,19 @@ PROBE = os.environ.get('PROBE', 'false').lower() == 'true'
 HERE = os.path.dirname(os.path.abspath(__file__))
 SCHED = os.path.join(HERE, '..', 'data', 'schedule.json')
 
-def send(content):
-    body = json.dumps({'msgtype': 'markdown', 'markdown': {'content': content}}).encode('utf-8')
+def send(content, msgtype='markdown'):
+    body = json.dumps({msgtype: {'content': content}}).encode('utf-8')
     req = urllib.request.Request(WEBHOOK, data=body, headers={'Content-Type': 'application/json'})
     with urllib.request.urlopen(req, timeout=30) as r:
         print('webhook:', r.status, r.read().decode(), flush=True)
+
+def send_image(path):
+    import base64, hashlib
+    d = open(path, 'rb').read()
+    body = json.dumps({'msgtype': 'image', 'image': {'base64': base64.b64encode(d).decode(), 'md5': hashlib.md5(d).hexdigest()}}).encode('utf-8')
+    req = urllib.request.Request(WEBHOOK, data=body, headers={'Content-Type': 'application/json'})
+    with urllib.request.urlopen(req, timeout=60) as r:
+        print('webhook img:', r.status, r.read().decode(), flush=True)
 
 if PROBE:
     send('【年轮·通道自检】云端推送链路测试，本条为自检消息，请忽略。')
@@ -24,6 +32,17 @@ hit = next((d for d in s['days'] if d['date'] == today), None)
 if not hit:
     print('NO_DATA', today, flush=True); sys.exit(0)
 n = int(hit['day'])
+if n == 1:
+    intro = ("Hi~导师伙伴们，大家好！\n"
+             "👀我是你们的新朋友😊年轮，也是导师成长营的运营小助手~\n"
+             "🌳树长一圈，我陪你们成长一段~\n"
+             "未来我将一起陪伴大家共同学习~⛳\n"
+             "即日起，西安公司高绩效教练·导师成长营4期-共读计划学习启动\n"
+             "📕本期共读《第二座山》")
+    send(intro, 'text')
+    img = os.path.join(HERE, '..', 'kickoff.png')
+    if os.path.exists(img):
+        send_image(img)
 content = (f"🌙 晚间共读 · 《第二座山》\n"
            f"👀{hit.get('intro', '')}\n"
            f"🎧 [点击收听“{hit.get('badge', hit['chapter'])}”第{n}天共读]({hit['link']})\n"

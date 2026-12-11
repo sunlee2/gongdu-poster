@@ -44,7 +44,7 @@ if n == 1:
     if os.path.exists(img):
         send_image(img)
 _base = hit['link'].split('?')[0]
-if n <= 10:
+if n <= 20:
     _base = _base.replace('day' + hit['day'] + '.html', 'day' + hit['day'] + '_qr.html')
 link = _base + '?v=' + str(int(datetime.now(timezone(timedelta(hours=8))).timestamp()))
 content = (f"🌙 晚间共读 · 《第二座山》\n"

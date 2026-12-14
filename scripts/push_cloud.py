@@ -41,9 +41,12 @@ if GH and not PROBE:
                                      headers={'Authorization': 'token ' + GH, 'User-Agent': 'gongdu', 'Accept': 'application/vnd.github+json'})
         runs = json.load(urllib.request.urlopen(req, timeout=30)).get('workflow_runs', [])
         today = datetime.now(timezone(timedelta(hours=8))).strftime('%Y-%m-%d')
+        self_run = os.environ.get('GITHUB_RUN_ID', '')
         for r in runs:
             if r.get('name') != 'daily-push':
                 continue
+            if str(r.get('id')) == self_run:
+                continue  # 排除当前运行自身，否则会误判「今日已推」而跳过（12-14 Day06 漏发教训）
             try:
                 d = (datetime.fromisoformat(r.get('created_at', '').replace('Z', '+00:00')) + timedelta(hours=8)).strftime('%Y-%m-%d')
             except Exception:

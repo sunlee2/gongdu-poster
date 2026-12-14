@@ -1,5 +1,7 @@
 name: daily-push
 on:
+  schedule:
+    - cron: '35 10 * * *'
   workflow_dispatch:
     inputs:
       probe:
@@ -14,5 +16,6 @@ jobs:
       - name: push
         env:
           WECOM_WEBHOOK: ${{ secrets.WECOM_WEBHOOK }}
+          GH_TOKEN: ${{ secrets.GH_TOKEN }}
           PROBE: ${{ inputs.probe }}
         run: python3 scripts/push_cloud.py

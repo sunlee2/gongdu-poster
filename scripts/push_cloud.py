@@ -32,6 +32,27 @@ hit = next((d for d in s['days'] if d['date'] == today), None)
 if not hit:
     print('NO_DATA', today, flush=True); sys.exit(0)
 n = int(hit['day'])
+# 幂等：当天已有成功/进行中的 daily-push 运行则跳过，防止云端定时与本地触发重复发
+GH = os.environ.get('GH_TOKEN', '')
+if GH and not PROBE:
+    try:
+        repo = os.environ.get('GITHUB_REPOSITORY', 'sunlee2/gongdu-poster')
+        req = urllib.request.Request('https://api.github.com/repos/' + repo + '/actions/runs?per_page=30',
+                                     headers={'Authorization': 'token ' + GH, 'User-Agent': 'gongdu', 'Accept': 'application/vnd.github+json'})
+        runs = json.load(urllib.request.urlopen(req, timeout=30)).get('workflow_runs', [])
+        today = datetime.now(timezone(timedelta(hours=8))).strftime('%Y-%m-%d')
+        for r in runs:
+            if r.get('name') != 'daily-push':
+                continue
+            try:
+                d = (datetime.fromisoformat(r.get('created_at', '').replace('Z', '+00:00')) + timedelta(hours=8)).strftime('%Y-%m-%d')
+            except Exception:
+                continue
+            if d == today and (r.get('conclusion') == 'success' or r.get('status') in ('in_progress', 'queued')):
+                print('ALREADY_PUSHED_TODAY', r['id'], r.get('event'), flush=True)
+                sys.exit(0)
+    except Exception as e:
+        print('idempotency check failed, proceed:', e, flush=True)
 if n == 1:
     intro = ("Hi~导师伙伴们，大家好！\n"
              "👀我是你们的新朋友😊年轮，也是导师成长营的运营小助手~\n"

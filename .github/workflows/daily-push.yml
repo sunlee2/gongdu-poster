@@ -1,6 +1,8 @@
 name: daily-push
 on:
   schedule:
+    # 关机日准点通道：提前蹲守、脚本内睡等到 18:30:05 准点发；双时点互为备份（GitHub 原生 schedule 偶发延迟/跳过）
+    - cron: '55 9 * * *'
     - cron: '35 10 * * *'
   workflow_dispatch:
     inputs:

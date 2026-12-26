@@ -84,9 +84,10 @@ n = int(hit['day'])
 
 # —— schedule 触发的运行（关机日云端通道）：睡等到 18:30:05 准点 ——
 if os.environ.get('GITHUB_EVENT_NAME') == 'schedule':
-    delta = (cst_now().replace(hour=18, minute=30, second=5, microsecond=0) - cst_now()).total_seconds()
+    jitter = int(os.environ.get('GITHUB_RUN_ID', '0') or 0) % 45
+    delta = (cst_now().replace(hour=18, minute=30, second=5, microsecond=0) + timedelta(seconds=jitter) - cst_now()).total_seconds()
     if delta > 0:
-        print(f'schedule run, wait {int(delta)}s until 18:30:05 CST', flush=True)
+        print(f'schedule run, wait {int(delta)}s until 18:30:05+{jitter}s CST', flush=True)
         time.sleep(delta)
 
 # —— 幂等检查 ——
@@ -111,10 +112,8 @@ if GH:
                 continue
             if r.get('conclusion') == 'success':
                 print('ALREADY_PUSHED_TODAY', r['id'], 'success', flush=True); sys.exit(0)
-            if r.get('status') in ('in_progress', 'queued'):
-                t = created.strftime('%H:%M')
-                if '18:28' <= t <= '18:31':
-                    print('ALREADY_PUSHED_TODAY', r['id'], 'active-dispatch', flush=True); sys.exit(0)
+            # 12-25 教训：不再把 in_progress/queued 算作已推——双 schedule 同窗会互跳导致整天漏发；
+            # 并发重复由标记文件(state/pushed) + jitter 错峰 + 兜底脚本日志验真三层拦住
     except Exception as e:
         print('idempotency check failed, proceed:', e, flush=True)
 
